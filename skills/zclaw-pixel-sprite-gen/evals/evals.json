@@ -1,0 +1,23 @@
+{
+  "skill_name": "pixel-sprite-gen",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我做个武侠游戏，需要一个黑衣剑客：八方向 64x64 像素角色图，SVG 和 PNG 都要，像经典 RPG 角色表那样",
+      "expected_output": "8 方向 sprite（svg+png 透明底）+ sheet + README；斜向与正向/背向在 1x 下可区分；接地行统一",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "SVG 能画像素图吗？我想给 RPG 主角做八方向走路动画，每方向 4 帧，32x32 单帧",
+      "expected_output": "走路循环 sheet（8 方向 x 4 帧）由脚本生成，SVG+PNG；帧间接地行一致、帧循环连贯",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "给我画一个像素宝箱图标，32x32，要有开盖/合盖两帧，俯视角游戏的",
+      "expected_output": "宝箱双帧 sprite（svg+png），由 spritekit 生成；两帧尺寸/接地一致",
+      "files": []
+    }
+  ]
+}
